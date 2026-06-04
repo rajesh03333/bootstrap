@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand bg-info">
+        <div class="container">
+            <div class="navbar-nav mx-auto">
+                <a class="nav-link text-white" href="#">Home</a>
+                <a class="nav-link text-white" href="#">Posts</a>
+                <a class="nav-link text-white" href="#">Contact</a>
+                <a class="nav-link text-white" href="#">Reels</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="d-flex align-items-center justify-content-center vh-100">
+        <div class="card shadow-sm" style="max-width: 720px; width: 95%;">
+            <div class="row g-0">
+                <div class="col-md-5">
+                    <img src="../student.jpg" class="img-fluid h-100 rounded-start object-fit-cover" alt="Product">
+                </div>
+                <div class="col-md-7">
+                    <div class="card-body">
+                        <h5 class="card-title">Graduation Hat</h5>
+                        <p class="card-text text-muted">A black Graduation Hat</p>
+                        <div class="d-flex align-items-center justify-content-between mt-4">
+                            <div>
+                                <span class="badge bg-success fs-5">New</span>
+                            </div>
+                            <div class="text-end">
+                                <div class="fs-3 text-primary fw-bold">$5,000</div>
+                                <div class="mt-2">
+                                    <a href="#" class="btn btn-outline-primary btn-sm me-2">Details</a>
+                                    <a href="#" class="btn btn-primary btn-sm">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .object-fit-cover { object-fit: cover; }
+        .card img { min-height: 220px; max-height: 360px; width: 100%; }
+        @media (max-width: 576px) {
+            .card img { min-height: 180px; }
+        }
+    </style>
+</body>
+</html>
